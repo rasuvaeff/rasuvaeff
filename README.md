@@ -131,9 +131,9 @@ Five that show the range:
 <!-- releases:start -->
 | Date | Release |
 |---|---|
+| 2026-11-29 | [**payments-paypal** v0.2.1](https://github.com/rasuvaeff/payments-paypal/releases/tag/v0.2.1) |
+| 2026-11-29 | [**payments-stripe** v0.1.2](https://github.com/rasuvaeff/payments-stripe/releases/tag/v0.1.2) |
 | 2026-11-29 | [**yii3-outbox-clickhouse** v1.7.0](https://github.com/rasuvaeff/yii3-outbox-clickhouse/releases/tag/v1.7.0) |
-| 2026-11-28 | [**payments-stripe** v0.1.0](https://github.com/rasuvaeff/payments-stripe/releases/tag/v0.1.0) |
-| 2026-11-28 | [**payments-paypal** v0.1.0](https://github.com/rasuvaeff/payments-paypal/releases/tag/v0.1.0) |
 | 2026-11-28 | [**payments-testing** v0.2.0](https://github.com/rasuvaeff/payments-testing/releases/tag/v0.2.0) |
 | 2026-11-28 | [**payments** v0.3.0](https://github.com/rasuvaeff/payments/releases/tag/v0.3.0) |
 <!-- releases:end -->
