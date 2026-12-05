@@ -15,7 +15,7 @@
 
 ### 👨‍💻 About
 
-Backend engineer with 15+ years of commercial PHP. I design and build high-load services and APIs — and I publish the reusable parts as open source: <!-- packages:count -->98<!-- /packages:count --> packages on Packagist so far.
+Backend engineer with 15+ years of commercial PHP. I design and build high-load services and APIs — and I publish the reusable parts as open source: <!-- packages:count -->99<!-- /packages:count --> packages on Packagist so far.
 
 - **10 years in ad-tech**: advertising networks with RTB (Real-Time Bidding) integrations, buying and selling traffic — MySQL for operational data, ClickHouse for impression analytics, Redis/Memcached for caching.
 - **Now**: product development on Yii3 / PHP 8.5 with Clean Architecture (Domain / Application / Infrastructure / Endpoint, boundaries enforced statically by Deptrac), plus support and refactoring of large Yii2 legacy systems.
@@ -83,7 +83,7 @@ Backend engineer with 15+ years of commercial PHP. I design and build high-load 
 
 ### 📦 Open Source — [packages on Packagist](https://packagist.org/packages/rasuvaeff/)
 
-**<!-- packages:count -->98<!-- /packages:count --> packages** — reusable PHP 8.3+ libraries with hardened CI/CD, SemVer, backward-compatibility checks, and tests on [Testo](https://php-testo.github.io) with mutation testing (MSI 85–100%).
+**<!-- packages:count -->99<!-- /packages:count --> packages** — reusable PHP 8.3+ libraries with hardened CI/CD, SemVer, backward-compatibility checks, and tests on [Testo](https://php-testo.github.io) with mutation testing (MSI 85–100%).
 
 How one person ships this many: see [Workflow](#-workflow--llm-driven-human-gated) below.
 
@@ -131,11 +131,11 @@ Five that show the range:
 <!-- releases:start -->
 | Date | Release |
 |---|---|
+| 2026-12-04 | [**prompt-payload** v0.1.0](https://github.com/rasuvaeff/prompt-payload/releases/tag/v0.1.0) |
 | 2026-12-04 | [**payments-paypal** v0.3.0](https://github.com/rasuvaeff/payments-paypal/releases/tag/v0.3.0) |
 | 2026-12-04 | [**payments-stripe** v0.2.0](https://github.com/rasuvaeff/payments-stripe/releases/tag/v0.2.0) |
 | 2026-12-04 | [**payments-testing** v0.3.0](https://github.com/rasuvaeff/payments-testing/releases/tag/v0.3.0) |
 | 2026-12-04 | [**yii3-idempotency-db** v3.1.2](https://github.com/rasuvaeff/yii3-idempotency-db/releases/tag/v3.1.2) |
-| 2026-12-04 | [**yii3-idempotency** v2.3.3](https://github.com/rasuvaeff/yii3-idempotency/releases/tag/v2.3.3) |
 <!-- releases:end -->
 
 ---
