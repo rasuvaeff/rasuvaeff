@@ -131,11 +131,11 @@ Five that show the range:
 <!-- releases:start -->
 | Date | Release |
 |---|---|
-| 2026-12-04 | [**prompt-payload** v0.1.0](https://github.com/rasuvaeff/prompt-payload/releases/tag/v0.1.0) |
-| 2026-12-04 | [**payments-paypal** v0.3.0](https://github.com/rasuvaeff/payments-paypal/releases/tag/v0.3.0) |
-| 2026-12-04 | [**payments-stripe** v0.2.0](https://github.com/rasuvaeff/payments-stripe/releases/tag/v0.2.0) |
-| 2026-12-04 | [**payments-testing** v0.3.0](https://github.com/rasuvaeff/payments-testing/releases/tag/v0.3.0) |
-| 2026-12-04 | [**yii3-idempotency-db** v3.1.2](https://github.com/rasuvaeff/yii3-idempotency-db/releases/tag/v3.1.2) |
+| 2026-12-05 | [**payments-stripe** v0.3.0](https://github.com/rasuvaeff/payments-stripe/releases/tag/v0.3.0) |
+| 2026-12-05 | [**payments-paypal** v0.4.0](https://github.com/rasuvaeff/payments-paypal/releases/tag/v0.4.0) |
+| 2026-12-05 | [**payments-testing** v0.4.0](https://github.com/rasuvaeff/payments-testing/releases/tag/v0.4.0) |
+| 2026-12-05 | [**payments** v0.5.0](https://github.com/rasuvaeff/payments/releases/tag/v0.5.0) |
+| 2026-12-05 | [**yii3-idempotency-db** v3.1.3](https://github.com/rasuvaeff/yii3-idempotency-db/releases/tag/v3.1.3) |
 <!-- releases:end -->
 
 ---
