@@ -131,11 +131,11 @@ Five that show the range:
 <!-- releases:start -->
 | Date | Release |
 |---|---|
-| 2026-12-14 | [**hongbao** v1.0.0](https://github.com/rasuvaeff/hongbao/releases/tag/v1.0.0) |
-| 2026-12-05 | [**payments-stripe** v0.3.0](https://github.com/rasuvaeff/payments-stripe/releases/tag/v0.3.0) |
-| 2026-12-05 | [**payments-paypal** v0.4.0](https://github.com/rasuvaeff/payments-paypal/releases/tag/v0.4.0) |
-| 2026-12-05 | [**payments-testing** v0.4.0](https://github.com/rasuvaeff/payments-testing/releases/tag/v0.4.0) |
-| 2026-12-05 | [**payments** v0.5.0](https://github.com/rasuvaeff/payments/releases/tag/v0.5.0) |
+| 2026-12-20 | [**property-testing-phpunit** v1.4.0](https://github.com/rasuvaeff/property-testing-phpunit/releases/tag/v1.4.0) |
+| 2026-12-20 | [**property-testing-testo** v1.7.0](https://github.com/rasuvaeff/property-testing-testo/releases/tag/v1.7.0) |
+| 2026-12-20 | [**property-testing-core** v1.10.0](https://github.com/rasuvaeff/property-testing-core/releases/tag/v1.10.0) |
+| 2026-12-20 | [**property-testing-sim** v0.2.1](https://github.com/rasuvaeff/property-testing-sim/releases/tag/v0.2.1) |
+| 2026-12-19 | [**payments-stripe** v0.4.0](https://github.com/rasuvaeff/payments-stripe/releases/tag/v0.4.0) |
 <!-- releases:end -->
 
 ---
