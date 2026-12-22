@@ -131,11 +131,11 @@ Five that show the range:
 <!-- releases:start -->
 | Date | Release |
 |---|---|
+| 2026-12-22 | [**schema** v1.2.1](https://github.com/rasuvaeff/schema/releases/tag/v1.2.1) |
 | 2026-12-20 | [**json-ld** v1.2.0](https://github.com/rasuvaeff/json-ld/releases/tag/v1.2.0) |
 | 2026-12-20 | [**property-testing-openapi** v0.24.0](https://github.com/rasuvaeff/property-testing-openapi/releases/tag/v0.24.0) |
 | 2026-12-20 | [**property-testing-phpunit** v1.4.0](https://github.com/rasuvaeff/property-testing-phpunit/releases/tag/v1.4.0) |
 | 2026-12-20 | [**property-testing-testo** v1.7.0](https://github.com/rasuvaeff/property-testing-testo/releases/tag/v1.7.0) |
-| 2026-12-20 | [**property-testing-core** v1.10.0](https://github.com/rasuvaeff/property-testing-core/releases/tag/v1.10.0) |
 <!-- releases:end -->
 
 ---
