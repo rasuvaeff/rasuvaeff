@@ -15,7 +15,7 @@
 
 ### 👨‍💻 About
 
-Backend engineer with 15+ years of commercial PHP. I design and build high-load services and APIs — and I publish the reusable parts as open source: <!-- packages:count -->100<!-- /packages:count --> packages on Packagist so far.
+Backend engineer with 15+ years of commercial PHP. I design and build high-load services and APIs — and I publish the reusable parts as open source: <!-- packages:count -->108<!-- /packages:count --> packages on Packagist so far.
 
 - **10 years in ad-tech**: advertising networks with RTB (Real-Time Bidding) integrations, buying and selling traffic — MySQL for operational data, ClickHouse for impression analytics, Redis/Memcached for caching.
 - **Now**: product development on Yii3 / PHP 8.5 with Clean Architecture (Domain / Application / Infrastructure / Endpoint, boundaries enforced statically by Deptrac), plus support and refactoring of large Yii2 legacy systems.
@@ -83,7 +83,7 @@ Backend engineer with 15+ years of commercial PHP. I design and build high-load 
 
 ### 📦 Open Source — [packages on Packagist](https://packagist.org/packages/rasuvaeff/)
 
-**<!-- packages:count -->100<!-- /packages:count --> packages** — reusable PHP 8.3+ libraries with hardened CI/CD, SemVer, backward-compatibility checks, and tests on [Testo](https://php-testo.github.io) with mutation testing (MSI 85–100%).
+**<!-- packages:count -->108<!-- /packages:count --> packages** — reusable PHP 8.3+ libraries with hardened CI/CD, SemVer, backward-compatibility checks, and tests on [Testo](https://php-testo.github.io) with mutation testing (MSI 85–100%).
 
 How one person ships this many: see [Workflow](#-workflow--llm-driven-human-gated) below.
 
@@ -131,11 +131,11 @@ Five that show the range:
 <!-- releases:start -->
 | Date | Release |
 |---|---|
-| 2026-12-23 | [**understudy** v1.2.4](https://github.com/rasuvaeff/understudy/releases/tag/v1.2.4) |
-| 2026-12-23 | [**understudy-phpstan** v1.2.2](https://github.com/rasuvaeff/understudy-phpstan/releases/tag/v1.2.2) |
-| 2026-12-23 | [**yii3-settings-db** v2.3.0](https://github.com/rasuvaeff/yii3-settings-db/releases/tag/v2.3.0) |
-| 2026-12-23 | [**yii3-idempotency-db** v3.2.0](https://github.com/rasuvaeff/yii3-idempotency-db/releases/tag/v3.2.0) |
-| 2026-12-23 | [**yii3-outbox-db** v2.7.0](https://github.com/rasuvaeff/yii3-outbox-db/releases/tag/v2.7.0) |
+| 2026-12-25 | [**outbox-webhooks-bridge** v0.2.0](https://github.com/rasuvaeff/outbox-webhooks-bridge/releases/tag/v0.2.0) |
+| 2026-12-25 | [**yii3-idempotency-db** v4.1.0](https://github.com/rasuvaeff/yii3-idempotency-db/releases/tag/v4.1.0) |
+| 2026-12-25 | [**yii3-webhooks-db** v5.1.0](https://github.com/rasuvaeff/yii3-webhooks-db/releases/tag/v5.1.0) |
+| 2026-12-25 | [**yii3-outbox-db** v3.1.0](https://github.com/rasuvaeff/yii3-outbox-db/releases/tag/v3.1.0) |
+| 2026-12-25 | [**webhooks** v0.1.1](https://github.com/rasuvaeff/webhooks/releases/tag/v0.1.1) |
 <!-- releases:end -->
 
 ---
