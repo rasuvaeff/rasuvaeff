@@ -131,11 +131,11 @@ Five that show the range:
 <!-- releases:start -->
 | Date | Release |
 |---|---|
-| 2026-12-26 | [**yii3-filestorage-attachments** v0.6.1](https://github.com/rasuvaeff/yii3-filestorage-attachments/releases/tag/v0.6.1) |
-| 2026-12-26 | [**yii3-filestorage-db** v0.4.1](https://github.com/rasuvaeff/yii3-filestorage-db/releases/tag/v0.4.1) |
-| 2026-12-26 | [**yii3-filestorage-images** v0.10.0](https://github.com/rasuvaeff/yii3-filestorage-images/releases/tag/v0.10.0) |
-| 2026-12-26 | [**yii3-filestorage** v0.10.2](https://github.com/rasuvaeff/yii3-filestorage/releases/tag/v0.10.2) |
-| 2026-12-25 | [**idempotency-pdo** v0.2.0](https://github.com/rasuvaeff/idempotency-pdo/releases/tag/v0.2.0) |
+| 2026-12-27 | [**concurrency-limits** v0.2.0](https://github.com/rasuvaeff/concurrency-limits/releases/tag/v0.2.0) |
+| 2026-12-27 | [**resilience** v1.0.0](https://github.com/rasuvaeff/resilience/releases/tag/v1.0.0) |
+| 2026-12-27 | [**yii3-clickhouse-toolkit** v1.6.0](https://github.com/rasuvaeff/yii3-clickhouse-toolkit/releases/tag/v1.6.0) |
+| 2026-12-27 | [**clickhouse-toolkit** v1.14.0](https://github.com/rasuvaeff/clickhouse-toolkit/releases/tag/v1.14.0) |
+| 2026-12-27 | [**bulkhead** v1.5.0](https://github.com/rasuvaeff/bulkhead/releases/tag/v1.5.0) |
 <!-- releases:end -->
 
 ---
