@@ -131,11 +131,11 @@ Five that show the range:
 <!-- releases:start -->
 | Date | Release |
 |---|---|
+| 2026-12-28 | [**mcp-openapi** v0.2.0](https://github.com/rasuvaeff/mcp-openapi/releases/tag/v0.2.0) |
+| 2026-12-28 | [**property-testing-openapi** v0.26.0](https://github.com/rasuvaeff/property-testing-openapi/releases/tag/v0.26.0) |
+| 2026-12-28 | [**openapi-contract** v0.21.0](https://github.com/rasuvaeff/openapi-contract/releases/tag/v0.21.0) |
 | 2026-12-27 | [**concurrency-limits** v0.2.0](https://github.com/rasuvaeff/concurrency-limits/releases/tag/v0.2.0) |
 | 2026-12-27 | [**resilience** v1.0.0](https://github.com/rasuvaeff/resilience/releases/tag/v1.0.0) |
-| 2026-12-27 | [**yii3-clickhouse-toolkit** v1.6.0](https://github.com/rasuvaeff/yii3-clickhouse-toolkit/releases/tag/v1.6.0) |
-| 2026-12-27 | [**clickhouse-toolkit** v1.14.0](https://github.com/rasuvaeff/clickhouse-toolkit/releases/tag/v1.14.0) |
-| 2026-12-27 | [**bulkhead** v1.5.0](https://github.com/rasuvaeff/bulkhead/releases/tag/v1.5.0) |
 <!-- releases:end -->
 
 ---
