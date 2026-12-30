@@ -131,11 +131,11 @@ Five that show the range:
 <!-- releases:start -->
 | Date | Release |
 |---|---|
-| 2026-12-28 | [**mcp-openapi** v0.2.0](https://github.com/rasuvaeff/mcp-openapi/releases/tag/v0.2.0) |
-| 2026-12-28 | [**property-testing-openapi** v0.26.0](https://github.com/rasuvaeff/property-testing-openapi/releases/tag/v0.26.0) |
-| 2026-12-28 | [**openapi-contract** v0.21.0](https://github.com/rasuvaeff/openapi-contract/releases/tag/v0.21.0) |
-| 2026-12-27 | [**concurrency-limits** v0.2.0](https://github.com/rasuvaeff/concurrency-limits/releases/tag/v0.2.0) |
-| 2026-12-27 | [**resilience** v1.0.0](https://github.com/rasuvaeff/resilience/releases/tag/v1.0.0) |
+| 2026-12-29 | [**property-testing-openapi** v0.27.0](https://github.com/rasuvaeff/property-testing-openapi/releases/tag/v0.27.0) |
+| 2026-12-29 | [**openapi-contract** v0.21.1](https://github.com/rasuvaeff/openapi-contract/releases/tag/v0.21.1) |
+| 2026-12-29 | [**yii3-mcp** v6.2.0](https://github.com/rasuvaeff/yii3-mcp/releases/tag/v6.2.0) |
+| 2026-12-29 | [**symfony-mcp** v0.2.0](https://github.com/rasuvaeff/symfony-mcp/releases/tag/v0.2.0) |
+| 2026-12-29 | [**laravel-mcp** v0.2.0](https://github.com/rasuvaeff/laravel-mcp/releases/tag/v0.2.0) |
 <!-- releases:end -->
 
 ---
