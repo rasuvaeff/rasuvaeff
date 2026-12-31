@@ -15,7 +15,7 @@
 
 ### 👨‍💻 About
 
-Backend engineer with 15+ years of commercial PHP. I design and build high-load services and APIs — and I publish the reusable parts as open source: <!-- packages:count -->108<!-- /packages:count --> packages on Packagist so far.
+Backend engineer with 15+ years of commercial PHP. I design and build high-load services and APIs — and I publish the reusable parts as open source: <!-- packages:count -->111<!-- /packages:count --> packages on Packagist so far.
 
 - **10 years in ad-tech**: advertising networks with RTB (Real-Time Bidding) integrations, buying and selling traffic — MySQL for operational data, ClickHouse for impression analytics, Redis/Memcached for caching.
 - **Now**: product development on Yii3 / PHP 8.5 with Clean Architecture (Domain / Application / Infrastructure / Endpoint, boundaries enforced statically by Deptrac), plus support and refactoring of large Yii2 legacy systems.
@@ -83,7 +83,7 @@ Backend engineer with 15+ years of commercial PHP. I design and build high-load 
 
 ### 📦 Open Source — [packages on Packagist](https://packagist.org/packages/rasuvaeff/)
 
-**<!-- packages:count -->108<!-- /packages:count --> packages** — reusable PHP 8.3+ libraries with hardened CI/CD, SemVer, backward-compatibility checks, and tests on [Testo](https://php-testo.github.io) with mutation testing (MSI 85–100%).
+**<!-- packages:count -->111<!-- /packages:count --> packages** — reusable PHP 8.3+ libraries with hardened CI/CD, SemVer, backward-compatibility checks, and tests on [Testo](https://php-testo.github.io) with mutation testing (MSI 85–100%).
 
 How one person ships this many: see [Workflow](#-workflow--llm-driven-human-gated) below.
 
@@ -131,11 +131,11 @@ Five that show the range:
 <!-- releases:start -->
 | Date | Release |
 |---|---|
-| 2026-12-29 | [**property-testing-openapi** v0.27.0](https://github.com/rasuvaeff/property-testing-openapi/releases/tag/v0.27.0) |
-| 2026-12-29 | [**openapi-contract** v0.21.1](https://github.com/rasuvaeff/openapi-contract/releases/tag/v0.21.1) |
-| 2026-12-29 | [**yii3-mcp** v6.2.0](https://github.com/rasuvaeff/yii3-mcp/releases/tag/v6.2.0) |
-| 2026-12-29 | [**symfony-mcp** v0.2.0](https://github.com/rasuvaeff/symfony-mcp/releases/tag/v0.2.0) |
-| 2026-12-29 | [**laravel-mcp** v0.2.0](https://github.com/rasuvaeff/laravel-mcp/releases/tag/v0.2.0) |
+| 2026-12-31 | [**yii3-ab-testing-db** v4.1.0](https://github.com/rasuvaeff/yii3-ab-testing-db/releases/tag/v4.1.0) |
+| 2026-12-31 | [**yii3-ab-testing-outbox** v5.1.0](https://github.com/rasuvaeff/yii3-ab-testing-outbox/releases/tag/v5.1.0) |
+| 2026-12-31 | [**ab-testing-clickhouse** v0.2.0](https://github.com/rasuvaeff/ab-testing-clickhouse/releases/tag/v0.2.0) |
+| 2026-12-31 | [**yii3-ab-testing** v3.1.0](https://github.com/rasuvaeff/yii3-ab-testing/releases/tag/v3.1.0) |
+| 2026-12-31 | [**ab-testing-web** v0.2.0](https://github.com/rasuvaeff/ab-testing-web/releases/tag/v0.2.0) |
 <!-- releases:end -->
 
 ---
