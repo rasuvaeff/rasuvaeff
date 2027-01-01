@@ -131,11 +131,11 @@ Five that show the range:
 <!-- releases:start -->
 | Date | Release |
 |---|---|
-| 2026-12-31 | [**yii3-ab-testing-db** v4.1.0](https://github.com/rasuvaeff/yii3-ab-testing-db/releases/tag/v4.1.0) |
-| 2026-12-31 | [**yii3-ab-testing-outbox** v5.1.0](https://github.com/rasuvaeff/yii3-ab-testing-outbox/releases/tag/v5.1.0) |
-| 2026-12-31 | [**ab-testing-clickhouse** v0.2.0](https://github.com/rasuvaeff/ab-testing-clickhouse/releases/tag/v0.2.0) |
-| 2026-12-31 | [**yii3-ab-testing** v3.1.0](https://github.com/rasuvaeff/yii3-ab-testing/releases/tag/v3.1.0) |
-| 2026-12-31 | [**ab-testing-web** v0.2.0](https://github.com/rasuvaeff/ab-testing-web/releases/tag/v0.2.0) |
+| 2026-12-31 | [**yii3-outbox-db** v4.0.2](https://github.com/rasuvaeff/yii3-outbox-db/releases/tag/v4.0.2) |
+| 2026-12-31 | [**yii3-webhooks-db** v6.0.2](https://github.com/rasuvaeff/yii3-webhooks-db/releases/tag/v6.0.2) |
+| 2026-12-31 | [**yii3-filestorage-attachments** v1.0.1](https://github.com/rasuvaeff/yii3-filestorage-attachments/releases/tag/v1.0.1) |
+| 2026-12-31 | [**webhooks-pdo** v0.2.1](https://github.com/rasuvaeff/webhooks-pdo/releases/tag/v0.2.1) |
+| 2026-12-31 | [**outbox-pdo** v0.2.1](https://github.com/rasuvaeff/outbox-pdo/releases/tag/v0.2.1) |
 <!-- releases:end -->
 
 ---
